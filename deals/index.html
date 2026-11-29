@@ -56,8 +56,338 @@ var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||ev.metaKey||ev.ctrlKey)re
 <div><h1>כל הדילים במקום אחד</h1><p class="sub">כל מה שפרסמנו בקבוצת שווה לאמא, מהחדש לישן</p></div>
 <a class="join" href="https://chat.whatsapp.com/DiWkfT10aMA1jx6AGPUe32" rel="noopener" data-join><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg><span>לקבוצת הוואטסאפ</span></a></div></div></header>
 <div class="tools"><input id="q" type="search" placeholder="חיפוש מוצר…" aria-label="חיפוש מוצר"></div>
-<div class="chips" role="group" aria-label="קטגוריה"><button class="chip" type="button" data-t="" aria-pressed="true">הכל</button><button class="chip" type="button" data-t="אמבטיה" aria-pressed="false">אמבטיה</button><button class="chip" type="button" data-t="בריאות" aria-pressed="false">בריאות</button><button class="chip" type="button" data-t="האכלה" aria-pressed="false">האכלה</button><button class="chip" type="button" data-t="לאמא" aria-pressed="false">לאמא</button><button class="chip" type="button" data-t="לילדים" aria-pressed="false">לילדים</button><button class="chip" type="button" data-t="לפעוטות" aria-pressed="false">לפעוטות</button><button class="chip" type="button" data-t="לתינוק" aria-pressed="false">לתינוק</button><button class="chip" type="button" data-t="צעצועים" aria-pressed="false">צעצועים</button><button class="chip" type="button" data-t="רעיון למתנה" aria-pressed="false">רעיון למתנה</button><button class="chip" type="button" data-t="שינה" aria-pressed="false">שינה</button></div>
-<main class="grid" id="grid"><article class="card" data-t="לתינוק" data-il="" data-q="מצלמת תינוק wifi שמתברגת לבית מנורה לתינוק">
+<div class="chips" role="group" aria-label="קטגוריה"><button class="chip" type="button" data-t="" aria-pressed="true">הכל</button><button class="chip" type="button" data-t="11.11 · חורף" aria-pressed="false">11.11 · חורף</button><button class="chip" type="button" data-t="11.11 · מתנה לחנוכה" aria-pressed="false">11.11 · מתנה לחנוכה</button><button class="chip" type="button" data-t="אמבטיה" aria-pressed="false">אמבטיה</button><button class="chip" type="button" data-t="בטיחות" aria-pressed="false">בטיחות</button><button class="chip" type="button" data-t="בריאות" aria-pressed="false">בריאות</button><button class="chip" type="button" data-t="גמילה" aria-pressed="false">גמילה</button><button class="chip" type="button" data-t="האכלה" aria-pressed="false">האכלה</button><button class="chip" type="button" data-t="הנקה" aria-pressed="false">הנקה</button><button class="chip" type="button" data-t="טיפוח" aria-pressed="false">טיפוח</button><button class="chip" type="button" data-t="יציאות" aria-pressed="false">יציאות</button><button class="chip" type="button" data-t="לאמא" aria-pressed="false">לאמא</button><button class="chip" type="button" data-t="לאמבטיה" aria-pressed="false">לאמבטיה</button><button class="chip" type="button" data-t="לבית הספר" aria-pressed="false">לבית הספר</button><button class="chip" type="button" data-t="לגן ולבית ספר" aria-pressed="false">לגן ולבית ספר</button><button class="chip" type="button" data-t="לחדר הילדים" aria-pressed="false">לחדר הילדים</button><button class="chip" type="button" data-t="לחדר התינוק" aria-pressed="false">לחדר התינוק</button><button class="chip" type="button" data-t="לחורף" aria-pressed="false">לחורף</button><button class="chip" type="button" data-t="לחצר ולגינה" aria-pressed="false">לחצר ולגינה</button><button class="chip" type="button" data-t="לטיולים" aria-pressed="false">לטיולים</button><button class="chip" type="button" data-t="לילדים" aria-pressed="false">לילדים</button><button class="chip" type="button" data-t="לילדים סקרנים" aria-pressed="false">לילדים סקרנים</button><button class="chip" type="button" data-t="לעגלה" aria-pressed="false">לעגלה</button><button class="chip" type="button" data-t="לפעוטות" aria-pressed="false">לפעוטות</button><button class="chip" type="button" data-t="לציור" aria-pressed="false">לציור</button><button class="chip" type="button" data-t="לקראת Black Friday" aria-pressed="false">לקראת Black Friday</button><button class="chip" type="button" data-t="לרכב" aria-pressed="false">לרכב</button><button class="chip" type="button" data-t="לשינה" aria-pressed="false">לשינה</button><button class="chip" type="button" data-t="לתינוק" aria-pressed="false">לתינוק</button><button class="chip" type="button" data-t="משחק דמיון" aria-pressed="false">משחק דמיון</button><button class="chip" type="button" data-t="מתנה לחנוכה" aria-pressed="false">מתנה לחנוכה</button><button class="chip" type="button" data-t="צעצועים" aria-pressed="false">צעצועים</button><button class="chip" type="button" data-t="רעיון למתנה" aria-pressed="false">רעיון למתנה</button><button class="chip" type="button" data-t="שינה" aria-pressed="false">שינה</button><button class="chip" type="button" data-t="⏰ *שעות אחרונות של יום 11.11*" aria-pressed="false">⏰ *שעות אחרונות של יום 11.11*</button></div>
+<main class="grid" id="grid"><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="מבוך מגנטי מעץ עם לוח ציור מתנה לחנוכה">
+<img src="img/2026-11-29-ima-29-1630.jpg" alt="מבוך מגנטי מעץ עם לוח ציור" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 29.11</span></div>
+<h2 class="name">מבוך מגנטי מעץ עם לוח ציור</h2><p class="il">מבוך מגנטי עם עט בחנות בארץ: 88 ₪</p><p class="ali">הדיל שלנו: 27 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות. עט מגנטי וטוש מחיק בערכה.</p><p>⚠️ יש כמה דגמים בעמוד, המחיר לאפשרות הזולה. הכדורים קטנים וסגורים מתחת לכיסוי, בכל זאת משחק בהשגחה לקטנים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3zs7sEv" target="_blank" rel="sponsored nofollow noopener" data-deal="מבוך מגנטי מעץ עם לוח ציור">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לציור" data-il="" data-q="משטח ציור במים 100x80 ס״מ לציור">
+<img src="img/2026-11-28-ima-28-1900.jpg" alt="משטח ציור במים 100x80 ס״מ" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לציור</span><span>פורסם 28.11</span></div>
+<h2 class="name">משטח ציור במים 100x80 ס״מ</h2><p class="ali">הדיל שלנו: 28 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-900 נמכרו. מגיע עם עטים וחותמות.</p><p>⚠️ הציור לא נשאר, הוא נעלם תוך כמה דקות. אחרי השימוש מייבשים ומקפלים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3EJltup" target="_blank" rel="sponsored nofollow noopener" data-deal="משטח ציור במים 100x80 ס״מ">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לפעוטות" data-il="" data-q="קוביית פעילות חושית 6 ב-1 לפעוטות">
+<img src="img/2026-11-28-ima-28-2130.jpg" alt="קוביית פעילות חושית 6 ב-1" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לפעוטות</span><span>פורסם 28.11</span></div>
+<h2 class="name">קוביית פעילות חושית 6 ב-1</h2><p class="ali">הדיל שלנו: 37 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-1,300 נמכרו.</p><p>⚠️ לבדוק בעמוד את הגיל המומלץ. משחקים בהשגחה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3IBzAYz" target="_blank" rel="sponsored nofollow noopener" data-deal="קוביית פעילות חושית 6 ב-1">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="מכונית פעלולים דו צדדית על שלט מתנה לחנוכה">
+<img src="img/2026-11-27-ima-27-1230.jpg" alt="מכונית פעלולים דו צדדית על שלט" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 27.11</span></div>
+<h2 class="name">מכונית פעלולים דו צדדית על שלט</h2><p class="ali">הדיל שלנו: 60 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-500 נמכרו.</p><p>⚠️ נטענת, זמן הנסיעה קצר יחסית לזמן הטעינה. לבדוק בעמוד כמה סוללות כלולות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3nC1YAh" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונית פעלולים דו צדדית על שלט">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="הנקה" data-il="" data-q="זוג משאבות חלב אלחוטיות, בלי ידיים הנקה">
+<img src="img/2026-11-26-ima-26.jpg" alt="זוג משאבות חלב אלחוטיות, בלי ידיים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">הנקה</span><span>פורסם 26.11</span></div>
+<h2 class="name">זוג משאבות חלב אלחוטיות, בלי ידיים</h2><p class="ali">הדיל שלנו: 219 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-500 נמכרו, נכנסות לחזייה ושואבות משני הצדדים בבת אחת, בלי צינורות ובלי לשבת צמודה לשקע</p><p>⚠️ שימו לב: המחיר לצבע תכלת, אפור וורוד יקרים יותר. בוחרים מידת משפך לפי הטבלה בעמוד. נטענות ב-USB-C.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3dFEgO9" target="_blank" rel="sponsored nofollow noopener" data-deal="זוג משאבות חלב אלחוטיות, בלי ידיים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="משחק דמיון" data-il="" data-q="ערכת ניקיון לילדים משחק דמיון">
+<img src="img/2026-11-26-ima-26-1600.jpg" alt="ערכת ניקיון לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">משחק דמיון</span><span>פורסם 26.11</span></div>
+<h2 class="name">ערכת ניקיון לילדים</h2><p class="ali">הדיל שלנו: 59 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-400 נמכרו.</p><p>⚠️ 8 או 13 חלקים לפי האפשרות בעמוד. בקבוקי הספריי הם צעצוע, לא ממלאים בחומרי ניקוי.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3D5vQhf" target="_blank" rel="sponsored nofollow noopener" data-deal="ערכת ניקיון לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחורף" data-il="" data-q="נעלי בית גבוהות לילדים לחורף">
+<img src="img/2026-11-26-ima-26-1900.jpg" alt="נעלי בית גבוהות לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחורף</span><span>פורסם 26.11</span></div>
+<h2 class="name">נעלי בית גבוהות לילדים</h2><p class="il">נעלי בית לילדים בחנות בארץ: 45 ₪</p><p class="ali">הדיל שלנו: 16 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות.</p><p>⚠️ נמכרו רק כ-250. בוחרים מידה לפי אורך כף הרגל בטבלה שבעמוד, מידות סיניות קטנות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2yjsABj" target="_blank" rel="sponsored nofollow noopener" data-deal="נעלי בית גבוהות לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="אוזניות בלוטות׳ גרפיטי לילדים עם לד מתנה לחנוכה">
+<img src="img/2026-11-26-ima-26-2130.jpg" alt="אוזניות בלוטות׳ גרפיטי לילדים עם לד" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 26.11</span></div>
+<h2 class="name">אוזניות בלוטות׳ גרפיטי לילדים עם לד</h2><p class="ali">הדיל שלנו: 60 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-500 נמכרו. מיקרופון מובנה.</p><p>⚠️ אין בהן הגבלת עוצמה כמו באוזניות ייעודיות לילדים, כדאי לשים לב לווליום.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3iu5GJj" target="_blank" rel="sponsored nofollow noopener" data-deal="אוזניות בלוטות׳ גרפיטי לילדים עם לד">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="טיפוח" data-il="" data-q="מסיר שיער ipl לבית עם קירור קרח טיפוח">
+<img src="img/2026-11-25-ima-25.jpg" alt="מסיר שיער IPL לבית עם קירור קרח" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">טיפוח</span><span>פורסם 25.11</span></div>
+<h2 class="name">מסיר שיער IPL לבית עם קירור קרח</h2><p class="il">מסיר שיער IPL בחנות בארץ: 290 ₪</p><p class="ali">הדיל שלנו: 202 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,300 נמכרו, טיפולים בבית במקום סדרה בקליניקה, עם ראש מקרר שמרגיע את העור בזמן ההבזק</p><p>⚠️ שימו לב: בוחרים EU Plug בעמוד. IPL לא עובד על שיער בהיר מאוד (בלונד, אדום, אפור) ולא מתאים לעור כהה מאוד, יש טבלה בעמוד. כדאי לנסות קודם על אזור קטן.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c456tfu9" target="_blank" rel="sponsored nofollow noopener" data-deal="מסיר שיער IPL לבית עם קירור קרח">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="זוג מכשירי קשר נטענים לילדים מתנה לחנוכה">
+<img src="img/2026-11-25-ima-25-1600.jpg" alt="זוג מכשירי קשר נטענים לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 25.11</span></div>
+<h2 class="name">זוג מכשירי קשר נטענים לילדים</h2><p class="il">ווקי טוקי לילדים בחנות בארץ: 95 ₪</p><p class="ali">הדיל שלנו: 44 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-1,400 נמכרו. שני מכשירים בחבילה, נטענים.</p><p>⚠️ הטווח קצר יותר בתוך בניין עם קירות. לבדוק בעמוד את הצבעים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4L4MG9r" target="_blank" rel="sponsored nofollow noopener" data-deal="זוג מכשירי קשר נטענים לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לשינה" data-il="" data-q="מכשיר רעש לבן עם אור לילה לשינה">
+<img src="img/2026-11-25-ima-25-1900.jpg" alt="מכשיר רעש לבן עם אור לילה" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לשינה</span><span>פורסם 25.11</span></div>
+<h2 class="name">מכשיר רעש לבן עם אור לילה</h2><p class="il">מכשיר רעש לבן לתינוק בחנות בארץ: 105 ₪</p><p class="ali">הדיל שלנו: 47 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 96.9% ביקורות חיוביות, יותר מ-1,100 נמכרו. טיימר ו-30 רמות עוצמה.</p><p>⚠️ לא מניחים צמוד לראש התינוק ולא בעוצמה מלאה. מספר הצלילים (20 או 24) לפי הדגם שבוחרים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3T0B6gz" target="_blank" rel="sponsored nofollow noopener" data-deal="מכשיר רעש לבן עם אור לילה">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="אריחי בנייה מגנטיים מתנה לחנוכה">
+<img src="img/2026-11-25-ima-25-2130.jpg" alt="אריחי בנייה מגנטיים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 25.11</span></div>
+<h2 class="name">אריחי בנייה מגנטיים</h2><p class="ali">הדיל שלנו: 93 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות.</p><p>⚠️ המחיר לסט הקטן, כמות החלקים לפי האפשרות בעמוד. יש מגנטים בפנים: לגיל 3 ומעלה ובהשגחה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4EjkHRX" target="_blank" rel="sponsored nofollow noopener" data-deal="אריחי בנייה מגנטיים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לתינוק" data-il="" data-q="מוניטור תינוק עם מסך 5 אינץ׳ ומצלמה מסתובבת לתינוק">
+<img src="img/2026-11-24-ima-24.jpg" alt="מוניטור תינוק עם מסך 5 אינץ׳ ומצלמה מסתובבת" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לתינוק</span><span>פורסם 24.11</span></div>
+<h2 class="name">מוניטור תינוק עם מסך 5 אינץ׳ ומצלמה מסתובבת</h2><p class="il">מוניטור תינוק עם מסך 5 אינץ׳ בחנות בארץ: 258 ₪</p><p class="ali">הדיל שלנו: 181 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-5,000 נמכרו, מסך נפרד שעובד בלי ווייפיי ובלי אפליקציה, עם ראיית לילה, דיבור חזרה ומצלמה שמסתובבת מרחוק</p><p>⚠️ שימו לב: הצפייה רק מהמסך שבערכה, לא מהטלפון. נטען בכבל USB, כדאי לבדוק בעמוד איזה מתאם שקע מגיע.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4m88CVx" target="_blank" rel="sponsored nofollow noopener" data-deal="מוניטור תינוק עם מסך 5 אינץ׳ ומצלמה מסתובבת">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחדר התינוק" data-il="" data-q="מצלמת wifi לחדר התינוק 5mp לחדר התינוק">
+<img src="img/2026-11-24-ima-24-1600.jpg" alt="מצלמת WiFi לחדר התינוק 5MP" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחדר התינוק</span><span>פורסם 24.11</span></div>
+<h2 class="name">מצלמת WiFi לחדר התינוק 5MP</h2><p class="ali">הדיל שלנו: 53 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-1,200 נמכרו. מסתובבת 350 מעלות, ראיית לילה.</p><p>⚠️ עובדת עם הווייפיי בבית ואפליקציה בטלפון. זו מצלמת בית רגילה, לא מוניטור רפואי.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4mb09nB" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת WiFi לחדר התינוק 5MP">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="מיקרוסקופ כיס דיגיטלי לילדים עם מסך מתנה לחנוכה">
+<img src="img/2026-11-24-ima-24-1900.jpg" alt="מיקרוסקופ כיס דיגיטלי לילדים עם מסך" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 24.11</span></div>
+<h2 class="name">מיקרוסקופ כיס דיגיטלי לילדים עם מסך</h2><p class="il">מיקרוסקופ דיגיטלי לילדים עם מסך בחנות בארץ: 189 ₪</p><p class="ali">הדיל שלנו: 63 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-1,400 נמכרו. הגדלה עד פי 1000, נטען.</p><p>⚠️ המסך 2 אינץ׳, זה צעצוע מדע ולא מיקרוסקופ מעבדה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3aQZmmt" target="_blank" rel="sponsored nofollow noopener" data-deal="מיקרוסקופ כיס דיגיטלי לילדים עם מסך">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לציור" data-il="" data-q="לוח ציור lcd צבעוני לילדים לציור">
+<img src="img/2026-11-24-ima-24-2130.jpg" alt="לוח ציור LCD צבעוני לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לציור</span><span>פורסם 24.11</span></div>
+<h2 class="name">לוח ציור LCD צבעוני לילדים</h2><p class="il">לוח ציור אלקטרוני 12 אינץ׳ בחנות בארץ: 69 ₪</p><p class="ali">הדיל שלנו: 21 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-1,600 נמכרו. מוחקים בלחיצה אחת.</p><p>⚠️ המחיר לגודל הקטן (11 אינץ׳), 13 ו-16 יקרים יותר. הציור לא נשמר, רק מוחקים ומציירים מחדש.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3C6P7XB" target="_blank" rel="sponsored nofollow noopener" data-deal="לוח ציור LCD צבעוני לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לפעוטות" data-il="" data-q="לוח פעילות מעץ בסגנון מונטסורי לפעוטות">
+<img src="img/2026-11-23-ima-23-1.jpg" alt="לוח פעילות מעץ בסגנון מונטסורי" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לפעוטות</span><span>פורסם 23.11</span></div>
+<h2 class="name">לוח פעילות מעץ בסגנון מונטסורי</h2><p class="ali">הדיל שלנו: 92 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-600 נמכרו, הרבה פעילויות בקופסה אחת: דיג מגנטי, הקשה ומיון צורות, לגיל שמגלה את הידיים</p><p>⚠️ שימו לב: יש חלקים קטנים, משחקים רק בהשגחה. גדול יותר ממה שנראה בתמונה, לבדוק מידות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c38Eegpj" target="_blank" rel="sponsored nofollow noopener" data-deal="לוח פעילות מעץ בסגנון מונטסורי">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחדר הילדים" data-il="" data-q="מקרן כוכבים וגלקסיה ב-usb לחדר הילדים">
+<img src="img/2026-11-23-ima-23-2.jpg" alt="מקרן כוכבים וגלקסיה ב-USB" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחדר הילדים</span><span>פורסם 23.11</span></div>
+<h2 class="name">מקרן כוכבים וגלקסיה ב-USB</h2><p class="il">מקרן כוכבים לחדר ילדים בחנות בארץ: 69 ₪</p><p class="ali">הדיל שלנו: 42 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-12,000 נמכרו, הופך את התקרה לשמי לילה לפני השינה, עם כמה מצבי תאורה ודיסקים להחלפה</p><p>⚠️ שימו לב: עובד בחיבור USB בלבד, צריך מטען לקיר או פאוורבנק. מגיע גם עם בסיס לרכב.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2JcCEfJ" target="_blank" rel="sponsored nofollow noopener" data-deal="מקרן כוכבים וגלקסיה ב-USB">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לשינה" data-il="" data-q="שק שינה לתינוק עם שרוולים נשלפים לשינה">
+<img src="img/2026-11-23-ima-23-4.jpg" alt="שק שינה לתינוק עם שרוולים נשלפים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לשינה</span><span>פורסם 23.11</span></div>
+<h2 class="name">שק שינה לתינוק עם שרוולים נשלפים</h2><p class="il">שק שינה לתינוק בחנות בארץ: 99 ₪</p><p class="ali">הדיל שלנו: 67 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 96.8% ביקורות חיוביות, כותנה רכה, והשרוולים יורדים כשחם, אז מתאים גם לחורף וגם לאביב</p><p>⚠️ שימו לב: נמכרו רק כ-180, אז שווה לקרוא ביקורות. בוחרים מידה לפי גיל וגובה בטבלה שבעמוד.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3BSB1iv" target="_blank" rel="sponsored nofollow noopener" data-deal="שק שינה לתינוק עם שרוולים נשלפים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לאמא" data-il="" data-q="משאבת חלב חשמלית בלי ידיים עם חימום לאמא">
+<img src="img/2026-11-23-ima-23-5.jpg" alt="משאבת חלב חשמלית בלי ידיים עם חימום" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לאמא</span><span>פורסם 23.11</span></div>
+<h2 class="name">משאבת חלב חשמלית בלי ידיים עם חימום</h2><p class="ali">הדיל שלנו: 117 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,400 נמכרו, נכנסת לחזייה ושואבת בלי ידיים, עם חימום עדין ומסך שמראה מצב ועוצמה</p><p>⚠️ שימו לב: המחיר לאפשרות הזולה, לבדוק בעמוד אם זו משאבה אחת או זוג ואיזה גודל משפך מתאים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3zi5jhP" target="_blank" rel="sponsored nofollow noopener" data-deal="משאבת חלב חשמלית בלי ידיים עם חימום">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחורף" data-il="" data-q="נעלי בית פרוותיות לילדים בצורת קפיברה לחורף">
+<img src="img/2026-11-22-ima-22-1.jpg" alt="נעלי בית פרוותיות לילדים בצורת קפיברה" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחורף</span><span>פורסם 22.11</span></div>
+<h2 class="name">נעלי בית פרוותיות לילדים בצורת קפיברה</h2><p class="il">נעלי בית לילדים בחנות בארץ: 45 ₪</p><p class="ali">הדיל שלנו: 24 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, חמות ורכות לרגליים קטנות בערבי חורף, עם סוליה שלא מחליקה על הבלטות</p><p>⚠️ שימו לב: נמכרו רק כ-270. בוחרים מידה לפי אורך כף הרגל בטבלה שבעמוד, מידות סיניות קטנות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3tVWP7L" target="_blank" rel="sponsored nofollow noopener" data-deal="נעלי בית פרוותיות לילדים בצורת קפיברה">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לציור" data-il="" data-q="לוח ציור lcd לילדים 8.5 אינץ׳ לציור">
+<img src="img/2026-11-22-ima-22-2.jpg" alt="לוח ציור LCD לילדים 8.5 אינץ׳" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לציור</span><span>פורסם 22.11</span></div>
+<h2 class="name">לוח ציור LCD לילדים 8.5 אינץ׳</h2><p class="il">לוח ציור אלקטרוני 8.5 אינץ׳ בחנות בארץ: 45 ₪</p><p class="ali">הדיל שלנו: 13 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,700 נמכרו, מציירים, מוחקים בלחיצה ומתחילים מחדש, בלי דפים ובלי טושים על הקירות</p><p>⚠️ שימו לב: עובד על סוללת כפתור שמחזיקה הרבה זמן. הציור לא נשמר, רק מוחקים ומציירים מחדש.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3L8uS3R" target="_blank" rel="sponsored nofollow noopener" data-deal="לוח ציור LCD לילדים 8.5 אינץ׳">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="מצלמה לילדים שמדפיסה תמונות במקום מתנה לחנוכה">
+<img src="img/2026-11-22-ima-22-4.jpg" alt="מצלמה לילדים שמדפיסה תמונות במקום" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 22.11</span></div>
+<h2 class="name">מצלמה לילדים שמדפיסה תמונות במקום</h2><p class="il">מצלמה מדפיסה לילדים בחנות בארץ: 115 ₪</p><p class="ali">הדיל שלנו: 85 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 95.7% ביקורות חיוביות, יותר מ-1,500 נמכרו, מצלמים ומקבלים תמונה מודפסת בשחור לבן על נייר תרמי, בלי דיו</p><p>⚠️ שימו לב: הדירוג קצת נמוך מרוב הדילים שלנו. גלילי הנייר נגמרים מהר, שווה להוסיף עוד גלילים בהזמנה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3Nuw3CH" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמה לילדים שמדפיסה תמונות במקום">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="מכונית פעלולים דו צדדית על שלט מתנה לחנוכה">
+<img src="img/2026-11-22-ima-22-5.jpg" alt="מכונית פעלולים דו צדדית על שלט" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 22.11</span></div>
+<h2 class="name">מכונית פעלולים דו צדדית על שלט</h2><p class="ali">הדיל שלנו: 59 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-900 נמכרו, מתהפכת ונוסעת על שני הצדדים, עם אורות וגלגלי גומי שמתאימים גם לדשא</p><p>⚠️ שימו לב: נטענת, זמן הנסיעה קצר יחסית לטעינה. לבדוק בעמוד כמה סוללות כלולות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3s3DUOd" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונית פעלולים דו צדדית על שלט">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחצר ולגינה" data-il="" data-q="אקדח בועות אוטומטי לילדים לחצר ולגינה">
+<img src="img/2026-11-21-ima-21-4.jpg" alt="אקדח בועות אוטומטי לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחצר ולגינה</span><span>פורסם 21.11</span></div>
+<h2 class="name">אקדח בועות אוטומטי לילדים</h2><p class="il">אקדח בועות סבון בחנות בארץ: 62 ₪</p><p class="ali">הדיל שלנו: 26 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98.6% ביקורות חיוביות, יורה מאות בועות בלחיצה אחת, הילדים רצים אחרי הבועות ולא מבקשים מסך</p><p>⚠️ שימו לב: נמכרו רק כ-110. נוזל הבועות לפי האפשרות שבוחרים בעמוד, לבדוק אם כלול ואם צריך סוללות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3SucAV3" target="_blank" rel="sponsored nofollow noopener" data-deal="אקדח בועות אוטומטי לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="משחק דמיון" data-il="" data-q="שואב אבק צעצוע עם ערכת ניקיון לילדים משחק דמיון">
+<img src="img/2026-11-21-ima-21-5.jpg" alt="שואב אבק צעצוע עם ערכת ניקיון לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">משחק דמיון</span><span>פורסם 21.11</span></div>
+<h2 class="name">שואב אבק צעצוע עם ערכת ניקיון לילדים</h2><p class="il">שואב אבק צעצוע לילדים בחנות בארץ: 109 ₪</p><p class="ali">הדיל שלנו: 57 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-800 נמכרו, שואב שבאמת שואב פירורים קטנים, ומגב ומטאטא קטנים כדי &quot;לעזור&quot; לאמא</p><p>⚠️ שימו לב: כמות החלקים לפי האפשרות שבוחרים בעמוד. עובד על סוללות, לבדוק אם כלולות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3UO5WDb" target="_blank" rel="sponsored nofollow noopener" data-deal="שואב אבק צעצוע עם ערכת ניקיון לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="טאבלט 7 אינץ׳ לילדים עם כיסוי מגן מתנה לחנוכה">
+<img src="img/2026-11-20-ima-20-1.jpg" alt="טאבלט 7 אינץ׳ לילדים עם כיסוי מגן" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 20.11</span></div>
+<h2 class="name">טאבלט 7 אינץ׳ לילדים עם כיסוי מגן</h2><p class="ali">הדיל שלנו: 171 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,300 נמכרו, אנדרואיד 13 ו-32GB, כיסוי עבה שסופג נפילות ובקרת הורים</p><p>⚠️ שימו לב: זה טאבלט בסיסי לסרטונים ומשחקים פשוטים, לא למשחקים כבדים. תקע המטען לפי האפשרות בעמוד.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3pvWQXf" target="_blank" rel="sponsored nofollow noopener" data-deal="טאבלט 7 אינץ׳ לילדים עם כיסוי מגן">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחדר התינוק" data-il="" data-q="מצלמת wifi לחדר התינוק yi 2k לחדר התינוק">
+<img src="img/2026-11-20-ima-20-2.jpg" alt="מצלמת WiFi לחדר התינוק YI 2K" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחדר התינוק</span><span>פורסם 20.11</span></div>
+<h2 class="name">מצלמת WiFi לחדר התינוק YI 2K</h2><p class="ali">הדיל שלנו: 48 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 96.2% ביקורות חיוביות, יותר מ-1,500 נמכרו, רואים ושומעים את התינוק מהטלפון, עם ראיית לילה ודיבור חוזר</p><p>⚠️ שימו לב: המחיר הוא לאפשרות הזולה בעמוד, לבדוק כמה מצלמות כלולות בה. חלק מהתכונות באפליקציה דורשות מנוי.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4kzYq9F" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת WiFi לחדר התינוק YI 2K">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לאמא" data-il="" data-q="משאבת הנקה אלחוטית בלי ידיים לאמא">
+<img src="img/2026-11-20-card.jpg" alt="משאבת הנקה אלחוטית בלי ידיים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לאמא</span><span>פורסם 20.11</span></div>
+<h2 class="name">משאבת הנקה אלחוטית בלי ידיים</h2><p class="ali">הדיל שלנו: 90 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 91.6% ביקורות חיוביות, יותר מ-7,700 נמכרו, נכנסת לחזייה ושואבת בלי כבלים ובלי להחזיק, עם מסך, 4 מצבים ו-36 עוצמות</p><p>⚠️ שימו לב: הדירוג קצת נמוך מרוב הדילים שלנו. בוחרים מידת משפך לפי הטבלה בעמוד. לא תחליף למשאבה רפואית.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4BFFTT5" target="_blank" rel="sponsored nofollow noopener" data-deal="משאבת הנקה אלחוטית בלי ידיים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="זוג ווקי טוקי וידאו לילדים מתנה לחנוכה">
+<img src="img/2026-11-19-ima-19-1.jpg" alt="זוג ווקי טוקי וידאו לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 19.11</span></div>
+<h2 class="name">זוג ווקי טוקי וידאו לילדים</h2><p class="ali">הדיל שלנו: 31 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-3,700 נמכרו, מדברים ורואים אחד את השנייה במסך קטן, בלי טלפון ובלי אינטרנט, נטענים בכבל</p><p>⚠️ שימו לב: הטווח בפועל קצר יותר בתוך הבית עם קירות. מתאים למשחק, לא לשמירה על ילדים מרחוק.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2ziiHXT" target="_blank" rel="sponsored nofollow noopener" data-deal="זוג ווקי טוקי וידאו לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחדר הילדים" data-il="" data-q="מקרן כוכבים אסטרונאוט עם שלט לחדר הילדים">
+<img src="img/2026-11-19-ima-19-2.jpg" alt="מקרן כוכבים אסטרונאוט עם שלט" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחדר הילדים</span><span>פורסם 19.11</span></div>
+<h2 class="name">מקרן כוכבים אסטרונאוט עם שלט</h2><p class="ali">הדיל שלנו: 35 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 95.3% ביקורות חיוביות, יותר מ-2,000 נמכרו, הופך את התקרה לשמיים מלאי כוכבים לפני השינה, עם שלט וטיימר</p><p>⚠️ שימו לב: הדירוג קצת נמוך מרוב הדילים שלנו. עובד בחיבור לחשמל ב-USB, לבדוק אם המתאם כלול.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3Up4n7b" target="_blank" rel="sponsored nofollow noopener" data-deal="מקרן כוכבים אסטרונאוט עם שלט">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לילדים סקרנים" data-il="" data-q="מיקרוסקופ דיגיטלי כיס עם מסך לילדים סקרנים">
+<img src="img/2026-11-19-ima-19-3.jpg" alt="מיקרוסקופ דיגיטלי כיס עם מסך" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לילדים סקרנים</span><span>פורסם 19.11</span></div>
+<h2 class="name">מיקרוסקופ דיגיטלי כיס עם מסך</h2><p class="ali">הדיל שלנו: 64 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 97.2% ביקורות חיוביות, יותר מ-2,100 נמכרו, מסך 2 אינץ׳ ותאורת לד, מגלים איך נראים עלה, נמלה או בד מקרוב, ושומרים תמונות</p><p>⚠️ שימו לב: ההגדלה הכתובה בעמוד היא הגדלה דיגיטלית, לא של מיקרוסקופ מעבדה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3T9RHRF" target="_blank" rel="sponsored nofollow noopener" data-deal="מיקרוסקופ דיגיטלי כיס עם מסך">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לטיולים" data-il="" data-q="מנשא ארגונומי עם מושב ירכיים לטיולים">
+<img src="img/2026-11-19-ima-19-4.jpg" alt="מנשא ארגונומי עם מושב ירכיים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לטיולים</span><span>פורסם 19.11</span></div>
+<h2 class="name">מנשא ארגונומי עם מושב ירכיים</h2><p class="ali">הדיל שלנו: 84 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 95.7% ביקורות חיוביות, המשקל יורד על המותניים במקום על הכתפיים, נוח לטיולים ארוכים</p><p>⚠️ שימו לב: הדירוג קצת נמוך מרוב הדילים שלנו. בודקים את טבלת הגילאים והמשקל בעמוד, ותמיד פני התינוק גלויים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2ysussZ" target="_blank" rel="sponsored nofollow noopener" data-deal="מנשא ארגונומי עם מושב ירכיים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחדר הילדים" data-il="" data-q="מנורת לילה קפיברה נטענת לחדר הילדים">
+<img src="img/2026-11-19-ima-19-5.jpg" alt="מנורת לילה קפיברה נטענת" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחדר הילדים</span><span>פורסם 19.11</span></div>
+<h2 class="name">מנורת לילה קפיברה נטענת</h2><p class="ali">הדיל שלנו: 28 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, מנורת סיליקון רכה שנדלקת בנגיעה, אור חם וחלש לבקבוק של הלילה</p><p>⚠️ שימו לב: נמכרו רק כ-290, אז שווה לקרוא ביקורות. נטענת בכבל USB.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c37ck16Z" target="_blank" rel="sponsored nofollow noopener" data-deal="מנורת לילה קפיברה נטענת">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לשינה" data-il="" data-q="מכשיר רעש לבן נטען לתינוק עם אור לילה לשינה">
+<img src="img/2026-11-18-ima-18-1.jpg" alt="מכשיר רעש לבן נטען לתינוק עם אור לילה" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לשינה</span><span>פורסם 18.11</span></div>
+<h2 class="name">מכשיר רעש לבן נטען לתינוק עם אור לילה</h2><p class="il">מכשיר רעש לבן בחנות בארץ: 69 ₪</p><p class="ali">הדיל שלנו: 37 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 96.6% ביקורות חיוביות, יותר מ-1,800 נמכרו, רעש לבן וצלילים מרגיעים שעוזרים להירדם, נטען וקטן מספיק לקחת לסבתא או לטיול</p><p>⚠️ שימו לב: הדירוג קצת נמוך מרוב הדילים שלנו. לא מניחים צמוד לראש התינוק ולא בעוצמה מלאה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3DP8nCz" target="_blank" rel="sponsored nofollow noopener" data-deal="מכשיר רעש לבן נטען לתינוק עם אור לילה">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="מצלמה דיגיטלית לילדים עם כיסוי סיליקון מתנה לחנוכה">
+<img src="img/2026-11-18-ima-18-2.jpg" alt="מצלמה דיגיטלית לילדים עם כיסוי סיליקון" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 18.11</span></div>
+<h2 class="name">מצלמה דיגיטלית לילדים עם כיסוי סיליקון</h2><p class="ali">הדיל שלנו: 42 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,300 נמכרו, מצלמת תמונות ווידאו אמיתית בגודל של יד קטנה, עם כיסוי רך שמגן בנפילות</p><p>⚠️ שימו לב: כרטיס הזיכרון לפי האפשרות שבוחרים בעמוד, לבדוק אם כלול. איכות תמונה של מצלמת ילדים, לא של טלפון.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3j8hihL" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמה דיגיטלית לילדים עם כיסוי סיליקון">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לשינה" data-il="" data-q="שק שינה לתינוק 1.5 טוג לשינה">
+<img src="img/2026-11-18-ima-18-3.jpg" alt="שק שינה לתינוק 1.5 טוג" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לשינה</span><span>פורסם 18.11</span></div>
+<h2 class="name">שק שינה לתינוק 1.5 טוג</h2><p class="ali">הדיל שלנו: 56 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98.6% ביקורות חיוביות, התינוק נשאר מכוסה כל הלילה בלי שמיכה שזזה, עובי מתאים לחורף ישראלי בבית מחומם</p><p>⚠️ שימו לב: נמכרו רק כ-140, אז שווה לקרוא ביקורות. בוחרים מידה לפי גיל וגובה בטבלה שבעמוד.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4L4E3r7" target="_blank" rel="sponsored nofollow noopener" data-deal="שק שינה לתינוק 1.5 טוג">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לתינוק" data-il="" data-q="שואב נזלת חשמלי נטען לתינוק לתינוק">
+<img src="img/2026-11-18-ima-18-4.jpg" alt="שואב נזלת חשמלי נטען לתינוק" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לתינוק</span><span>פורסם 18.11</span></div>
+<h2 class="name">שואב נזלת חשמלי נטען לתינוק</h2><p class="ali">הדיל שלנו: 42 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, 3 עוצמות שאיבה וראשי סיליקון רכים, עם מנגינות שמרגיעות את התינוק בזמן השאיבה</p><p>⚠️ שימו לב: מתחילים בעוצמה הנמוכה ולא מכניסים עמוק לאף. שוטפים את הראש אחרי כל שימוש.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3o2Y9pX" target="_blank" rel="sponsored nofollow noopener" data-deal="שואב נזלת חשמלי נטען לתינוק">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לקראת Black Friday" data-il="" data-q="אריחי בנייה מגנטיים לילדים לקראת black friday">
+<img src="img/2026-11-18-ima-18-5.jpg" alt="אריחי בנייה מגנטיים לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לקראת Black Friday</span><span>פורסם 18.11</span></div>
+<h2 class="name">אריחי בנייה מגנטיים לילדים</h2><p class="ali">הדיל שלנו: 86 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, בונים בתים, מגדלים ומכוניות, משחק שהילדים חוזרים אליו שוב ושוב</p><p>⚠️ שימו לב: נמכרו רק כ-170. כמות החלקים לפי האפשרות שבוחרים בעמוד, לבדוק לפני שמשלמים. לא לגיל שמכניס חלקים לפה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3G17C57" target="_blank" rel="sponsored nofollow noopener" data-deal="אריחי בנייה מגנטיים לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="מכונת בועות אוטומטית עם 2 מאווררים מתנה לחנוכה">
+<img src="img/2026-11-17-ima-17-1.jpg" alt="מכונת בועות אוטומטית עם 2 מאווררים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 17.11</span></div>
+<h2 class="name">מכונת בועות אוטומטית עם 2 מאווררים</h2><p class="il">מכונת בועות לילדים בחנות בארץ: 130 ₪</p><p class="ali">הדיל שלנו: 61 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-500 נמכרו, אלפי בועות בדקה, מפעילים בכפתור והילדים רצים אחריהן</p><p>⚠️ שימו לב: נוזל בועות וסוללות לבדוק בעמוד מה כלול. שימוש בחוץ או במרפסת, הרצפה נהיית חלקלקה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3dOverp" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונת בועות אוטומטית עם 2 מאווררים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לבית הספר" data-il="" data-q="תיק גב לבנות עם הרבה תאים לבית הספר">
+<img src="img/2026-11-17-ima-17-2.jpg" alt="תיק גב לבנות עם הרבה תאים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לבית הספר</span><span>פורסם 17.11</span></div>
+<h2 class="name">תיק גב לבנות עם הרבה תאים</h2><p class="ali">הדיל שלנו: 64 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-800 נמכרו, תא למחשב, כיסים בצדדים ורצועות מרופדות</p><p>⚠️ שימו לב: לבדוק מידות בעמוד שהתיק מתאים לגיל. הצבע בתמונות עשוי להיות קצת שונה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2JxMcmn" target="_blank" rel="sponsored nofollow noopener" data-deal="תיק גב לבנות עם הרבה תאים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="האכלה" data-il="" data-q="מוצץ פירות 3 ב-1 לתינוק האכלה">
+<img src="img/2026-11-17-ima-17-3.jpg" alt="מוצץ פירות 3 ב-1 לתינוק" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">האכלה</span><span>פורסם 17.11</span></div>
+<h2 class="name">מוצץ פירות 3 ב-1 לתינוק</h2><p class="ali">הדיל שלנו: 9 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 99.2% ביקורות חיוביות, יותר מ-1,500 נמכרו, התינוק לועס פירות קפואים בלי סכנת חנק מחתיכות, טוב גם לצמיחת שיניים</p><p>⚠️ שימו לב: תמיד בהשגחה. מחליפים את הרשת כשהיא נקרעת.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c31neL3l" target="_blank" rel="sponsored nofollow noopener" data-deal="מוצץ פירות 3 ב-1 לתינוק">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="בטיחות" data-il="" data-q="מנעולי בטיחות מגנטיים לארונות בטיחות">
+<img src="img/2026-11-17-ima-17-4.jpg" alt="מנעולי בטיחות מגנטיים לארונות" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">בטיחות</span><span>פורסם 17.11</span></div>
+<h2 class="name">מנעולי בטיחות מגנטיים לארונות</h2><p class="ali">הדיל שלנו: 15 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 95.4% ביקורות חיוביות, יותר מ-3,500 נמכרו, מותקנים בפנים בלי קידוח, מבחוץ לא רואים כלום, נפתחים עם מפתח מגנטי</p><p>⚠️ שימו לב: מדביקים על משטח נקי ויבש ומחכים יום לפני שמשתמשים. שומרים את המפתח המגנטי גבוה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4Xdfo95" target="_blank" rel="sponsored nofollow noopener" data-deal="מנעולי בטיחות מגנטיים לארונות">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לתינוק" data-il="" data-q="מכשיר חשמלי לקיצוץ ציפורניים לתינוק לתינוק">
+<img src="img/2026-11-17-ima-17-5.jpg" alt="מכשיר חשמלי לקיצוץ ציפורניים לתינוק" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לתינוק</span><span>פורסם 17.11</span></div>
+<h2 class="name">מכשיר חשמלי לקיצוץ ציפורניים לתינוק</h2><p class="ali">הדיל שלנו: 10 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 92.9% ביקורות חיוביות, יותר מ-5,600 נמכרו, משייף במקום לחתוך, בלי פחד לפגוע באצבע, עם 6 ראשים לפי גיל</p><p>⚠️ שימו לב: 92.9% ביקורות חיוביות, קצת פחות מרוב הדילים שלנו. עובד על סוללה, לבדוק בעמוד אם כלולה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3QmLe3v" target="_blank" rel="sponsored nofollow noopener" data-deal="מכשיר חשמלי לקיצוץ ציפורניים לתינוק">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לרכב" data-il="" data-q="מסך 5 אינץ׳ עם מצלמה לתינוק ברכב לרכב">
+<img src="img/2026-11-16-ima-16-1.jpg" alt="מסך 5 אינץ׳ עם מצלמה לתינוק ברכב" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לרכב</span><span>פורסם 16.11</span></div>
+<h2 class="name">מסך 5 אינץ׳ עם מצלמה לתינוק ברכב</h2><p class="ali">הדיל שלנו: 152 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 100% ביקורות חיוביות, רואים את התינוק בכיסא הפונה אחורה בלי להסתובב, עם ראיית לילה</p><p>⚠️ שימו לב: נמכרו רק כ-120, אז שווה לקרוא ביקורות. מתחבר למצית ברכב. לא מסתכלים על המסך בזמן נסיעה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3QldFtp" target="_blank" rel="sponsored nofollow noopener" data-deal="מסך 5 אינץ׳ עם מצלמה לתינוק ברכב">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לילדים" data-il="" data-q="מברשת שיניים חשמלית בצורת u לילדים לילדים">
+<img src="img/2026-11-16-ima-16-2.jpg" alt="מברשת שיניים חשמלית בצורת U לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לילדים</span><span>פורסם 16.11</span></div>
+<h2 class="name">מברשת שיניים חשמלית בצורת U לילדים</h2><p class="ali">הדיל שלנו: 41 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 95.7% ביקורות חיוביות, יותר מ-300 נמכרו, צחצוח של כל השיניים ביחד עם טיימר, הופך את הצחצוח למשחק</p><p>⚠️ שימו לב: לבחור מידה לפי גיל. זו לא תחליף למברשת רגילה אצל רופא שיניים, כדאי לסיים במברשת רגילה מדי פעם.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c34Jdc5d" target="_blank" rel="sponsored nofollow noopener" data-deal="מברשת שיניים חשמלית בצורת U לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="האכלה" data-il="" data-q="סט האכלה 4 חלקים לתינוק האכלה">
+<img src="img/2026-11-16-ima-16-3.jpg" alt="סט האכלה 4 חלקים לתינוק" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">האכלה</span><span>פורסם 16.11</span></div>
+<h2 class="name">סט האכלה 4 חלקים לתינוק</h2><p class="ali">הדיל שלנו: 20 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 95.4% ביקורות חיוביות, יותר מ-1,100 נמכרו, בקבוק לדייסה, מזין פירות ופטמות, הכל בסט אחד במחיר נמוך</p><p>⚠️ שימו לב: לשטוף לפני שימוש ראשון. לבדוק באתר מה בדיוק כלול בצבע שבוחרים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3kE5G55" target="_blank" rel="sponsored nofollow noopener" data-deal="סט האכלה 4 חלקים לתינוק">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="גמילה" data-il="" data-q="סיר לילה לפעוטות גמילה">
+<img src="img/2026-11-16-ima-16-4.jpg" alt="סיר לילה לפעוטות" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">גמילה</span><span>פורסם 16.11</span></div>
+<h2 class="name">סיר לילה לפעוטות</h2><p class="ali">הדיל שלנו: 40 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-500 נמכרו, קל, יציב ונשטף בקלות, נוח לשלב הגמילה</p><p>⚠️ שימו לב: למרות השם בעמוד זה סיר עומד על הרצפה, לא מושב שמניחים על האסלה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3V3V4GT" target="_blank" rel="sponsored nofollow noopener" data-deal="סיר לילה לפעוטות">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="מתנה לחנוכה" data-il="" data-q="מכונית דריפט מיני על שלט kf20 מתנה לחנוכה">
+<img src="img/2026-11-16-ima-16-5.jpg" alt="מכונית דריפט מיני על שלט KF20" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">מתנה לחנוכה</span><span>פורסם 16.11</span></div>
+<h2 class="name">מכונית דריפט מיני על שלט KF20</h2><p class="ali">הדיל שלנו: 58 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: קנה מידה 1:64, הנעה 4x4 ודריפט על השולחן, יותר מ-2,400 נמכרו</p><p>⚠️ שימו לב: 94.7% ביקורות חיוביות, פחות מרוב הדילים שלנו. חלקים קטנים, לא לפעוטות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4e9gYUF" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונית דריפט מיני על שלט KF20">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לקראת Black Friday" data-il="" data-q="מחמם בקבוקים נייד ונטען bornbl לקראת black friday">
+<img src="img/2026-11-15-ima-15-1.jpg" alt="מחמם בקבוקים נייד ונטען BornBL" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לקראת Black Friday</span><span>פורסם 15.11</span></div>
+<h2 class="name">מחמם בקבוקים נייד ונטען BornBL</h2><p class="il">מחמם בקבוק נייד Biamba בחנות בארץ: 373 ₪</p><p class="ali">הדיל שלנו: 142 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-300 נמכרו, סוללה 8800mAh, מחממים מים או חלב בטיול, ברכב ובלילה בלי לחפש שקע</p><p>⚠️ שימו לב: מתאים לבקבוקים לפי הפתחים שהמוכר מפרט, לבדוק את סוג הבקבוק שלכם בעמוד. בודקים את החום על פרק היד לפני שנותנים לתינוק.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3RxuFZD" target="_blank" rel="sponsored nofollow noopener" data-deal="מחמם בקבוקים נייד ונטען BornBL">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לעגלה" data-il="" data-q="ווים מסתובבים לעגלת תינוק לעגלה">
+<img src="img/2026-11-15-ima-15-2.jpg" alt="ווים מסתובבים לעגלת תינוק" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לעגלה</span><span>פורסם 15.11</span></div>
+<h2 class="name">ווים מסתובבים לעגלת תינוק</h2><p class="ali">הדיל שלנו: 10 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-2,000 נמכרו, תולים שקיות ותיק על העגלה במקום לסחוב ביד, מסתובבים 360 מעלות</p><p>⚠️ שימו לב: לא להעמיס יותר מדי על הידית, עגלה עם משקל כבד מאחור יכולה להתהפך כשהתינוק יוצא.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3mzKXlh" target="_blank" rel="sponsored nofollow noopener" data-deal="ווים מסתובבים לעגלת תינוק">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לילדים" data-il="" data-q="אוזניות בלוטות׳ לילדים acer עם הגבלת עוצמה לילדים">
+<img src="img/2026-11-15-ima-15-3.jpg" alt="אוזניות בלוטות׳ לילדים Acer עם הגבלת עוצמה" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לילדים</span><span>פורסם 15.11</span></div>
+<h2 class="name">אוזניות בלוטות׳ לילדים Acer עם הגבלת עוצמה</h2><p class="ali">הדיל שלנו: 60 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-900 נמכרו, הגבלת עוצמה 85 או 94 דציבל, קלות ומתקפלות, בלוטות׳ 6.0</p><p>⚠️ שימו לב: גם עם הגבלה כדאי לא לשבת איתן שעות ברצף. נטענות בכבל, לבדוק באתר אם הוא כלול.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4SJAWRt" target="_blank" rel="sponsored nofollow noopener" data-deal="אוזניות בלוטות׳ לילדים Acer עם הגבלת עוצמה">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לאמבטיה" data-il="" data-q="רשת אחסון לצעצועי אמבטיה בצורת ברווז לאמבטיה">
+<img src="img/2026-11-15-ima-15-4.jpg" alt="רשת אחסון לצעצועי אמבטיה בצורת ברווז" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לאמבטיה</span><span>פורסם 15.11</span></div>
+<h2 class="name">רשת אחסון לצעצועי אמבטיה בצורת ברווז</h2><p class="ali">הדיל שלנו: 12 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-3,900 נמכרו, הצעצועים מתייבשים ברשת במקום להעלות עובש בפינה של האמבטיה</p><p>⚠️ שימו לב: נתלית בוואקום או בדבק על קרמיקה חלקה, על אריח מחוספס היא נופלת.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c30Booxv" target="_blank" rel="sponsored nofollow noopener" data-deal="רשת אחסון לצעצועי אמבטיה בצורת ברווז">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לחדר הילדים" data-il="" data-q="12 משטחי פאזל רכים לרצפה לחדר הילדים">
+<img src="img/2026-11-15-ima-15-5.jpg" alt="12 משטחי פאזל רכים לרצפה" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לחדר הילדים</span><span>פורסם 15.11</span></div>
+<h2 class="name">12 משטחי פאזל רכים לרצפה</h2><p class="ali">הדיל שלנו: 58 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,300 נמכרו, מרכיבים משטח משחק בגודל שרוצים, נשטף בקלות ומרכך נפילות</p><p>⚠️ שימו לב: כל משטח 30x30 ס״מ, אז 12 יחידות זה בערך מטר על מטר. כדאי לאוורר יום מהאריזה לפני שמניחים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3CAF7Xl" target="_blank" rel="sponsored nofollow noopener" data-deal="12 משטחי פאזל רכים לרצפה">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="11.11 · מתנה לחנוכה" data-il="" data-q="מיקרוסקופ לילדים עם מסך 2 אינץ׳ 11.11 · מתנה לחנוכה">
+<img src="img/2026-11-11-ima-1.jpg" alt="מיקרוסקופ לילדים עם מסך 2 אינץ׳" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">11.11 · מתנה לחנוכה</span><span>פורסם 11.11</span></div>
+<h2 class="name">מיקרוסקופ לילדים עם מסך 2 אינץ׳</h2><p class="il">מיקרוסקופ ילדים דומה בחנות בארץ: 99 ₪</p><p class="ali">הדיל שלנו: 65 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-2,300 נמכרו, מסך מובנה ושמירת תמונות וסרטונים</p><p>⚠️ שימו לב: הזום של 1000x הוא מה שהיצרן כותב. בפועל זה מצוין לעלים, חרקים ובדים, לא למעבדה. נטען ב-USB-C.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c40kF1Er" target="_blank" rel="sponsored nofollow noopener" data-deal="מיקרוסקופ לילדים עם מסך 2 אינץ׳">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="11.11 · חורף" data-il="" data-q="שק שינה פרוותי לתינוק עם כובע 11.11 · חורף">
+<img src="img/2026-11-11-ima-2.jpg" alt="שק שינה פרוותי לתינוק עם כובע" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">11.11 · חורף</span><span>פורסם 11.11</span></div>
+<h2 class="name">שק שינה פרוותי לתינוק עם כובע</h2><p class="ali">הדיל שלנו: 40 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, בד פרווה רך, כובע עם אוזניים וסגירת סקוץ׳</p><p>⚠️ שימו לב: בוחרים מידה לפי גיל (0-3, 6 או 9 חודשים), המחיר לצבע ולמידה הזולים. לא לכסות את הפנים של התינוק.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4eIEJOR" target="_blank" rel="sponsored nofollow noopener" data-deal="שק שינה פרוותי לתינוק עם כובע">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="11.11 · מתנה לחנוכה" data-il="" data-q="מצלמת ילדים שמדפיסה תמונות 11.11 · מתנה לחנוכה">
+<img src="img/2026-11-11-ima-3.jpg" alt="מצלמת ילדים שמדפיסה תמונות" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">11.11 · מתנה לחנוכה</span><span>פורסם 11.11</span></div>
+<h2 class="name">מצלמת ילדים שמדפיסה תמונות</h2><p class="il">מצלמת ילדים מדפיסה בחנות בארץ: 104 ₪</p><p class="ali">הדיל שלנו: 64 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 95.5% ביקורות חיוביות, יותר מ-2,000 נמכרו, מצלמים ומקבלים תמונה מודפסת תוך שניות</p><p>⚠️ שימו לב: ההדפסה על נייר תרמי בשחור לבן, לא בצבע. כדאי להוסיף גלילי נייר, הם נמכרים באותו עמוד.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4Kbgs2b" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת ילדים שמדפיסה תמונות">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="11.11 · מתנה לחנוכה" data-il="" data-q="כלב רובוט על שלט, הולך, רוקד ומתוכנת 11.11 · מתנה לחנוכה">
+<img src="img/2026-11-11-ima-4.jpg" alt="כלב רובוט על שלט, הולך, רוקד ומתוכנת" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">11.11 · מתנה לחנוכה</span><span>פורסם 11.11</span></div>
+<h2 class="name">כלב רובוט על שלט, הולך, רוקד ומתוכנת</h2><p class="il">כלב רובוט אינטראקטיבי בחנות בארץ: 119 ₪</p><p class="ali">הדיל שלנו: 93 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, מגיב למגע, רוקד ומבצע רצף תנועות שמתכנתים מהשלט</p><p>⚠️ שימו לב: נמכרו פחות מ-300, אז שווה לקרוא ביקורות. לבדוק באתר אילו סוללות צריך לשלט ואם הן כלולות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3D38Oxz" target="_blank" rel="sponsored nofollow noopener" data-deal="כלב רובוט על שלט, הולך, רוקד ומתוכנת">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="⏰ *שעות אחרונות של יום 11.11*" data-il="" data-q="ערכת ניסויים בחשמל ומגנטיות לילדים ⏰ *שעות אחרונות של יום 11.11*">
+<img src="img/2026-11-11-ima-5.jpg" alt="ערכת ניסויים בחשמל ומגנטיות לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">⏰ *שעות אחרונות של יום 11.11*</span><span>פורסם 11.11</span></div>
+<h2 class="name">ערכת ניסויים בחשמל ומגנטיות לילדים</h2><p class="il">ערכת מעגלים חשמליים לילדים בחנות בארץ: 159 ₪</p><p class="ali">הדיל שלנו: 52 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 96.7% ביקורות חיוביות, בונים מעגלים, אלקטרומגנט ומכונית רוח</p><p>⚠️ שימו לב: זו ערכה לימודית לגיל בית ספר, יש חלקים קטנים. סוללות לרוב לא כלולות, לבדוק באתר.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4eLYesr" target="_blank" rel="sponsored nofollow noopener" data-deal="ערכת ניסויים בחשמל ומגנטיות לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="צעצועים" data-il="" data-q="זוג ווקי טוקי לילדים btonera צעצועים">
+<img src="img/2026-11-10-ima-10.jpg" alt="זוג ווקי טוקי לילדים BTONERA" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">צעצועים</span><span>פורסם 10.11</span></div>
+<h2 class="name">זוג ווקי טוקי לילדים BTONERA</h2><p class="il">ווקי טוקי לילדים בארץ: מ-95 ₪</p><p class="ali">הדיל שלנו: 69 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, זוג מכשירים שנטענים ב-USB-C</p><p>⚠️ הטווח בפועל תלוי בשטח, בין בניינים הוא קצר בהרבה ממה שכתוב על האריזה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3lO2XXD" target="_blank" rel="sponsored nofollow noopener" data-deal="זוג ווקי טוקי לילדים BTONERA">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="צעצועים" data-il="" data-q="מגדל מקלות מעץ בשיטת מונטסורי צעצועים">
+<img src="img/2026-11-10-ima-11.jpg" alt="מגדל מקלות מעץ בשיטת מונטסורי" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">צעצועים</span><span>פורסם 10.11</span></div>
+<h2 class="name">מגדל מקלות מעץ בשיטת מונטסורי</h2><p class="ali">הדיל שלנו: 61 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-2,800 נמכרו, עשוי עץ</p><p>⚠️ יש בו כדורים ומקלות קטנים, משחקים רק בהשגחה של מבוגר.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3sO1On5" target="_blank" rel="sponsored nofollow noopener" data-deal="מגדל מקלות מעץ בשיטת מונטסורי">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="יציאות" data-il="" data-q="מנשא ארגונומי עם מושב מותן יציאות">
+<img src="img/2026-11-09-ima-5.jpg" alt="מנשא ארגונומי עם מושב מותן" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">יציאות</span><span>פורסם 09.11</span></div>
+<h2 class="name">מנשא ארגונומי עם מושב מותן</h2><p class="il">מנשאים ארגונומיים בארץ: מ-129 ₪</p><p class="ali">הדיל שלנו: 57 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 96.9% ביקורות חיוביות, מושב מותן מובנה שמוריד עומס מהגב</p><p>⚠️ לבדוק באתר את הגיל והמשקל המומלצים לפני שקונים. יש כמה צבעים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3Al5XLt" target="_blank" rel="sponsored nofollow noopener" data-deal="מנשא ארגונומי עם מושב מותן">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לתינוק" data-il="" data-q="מטפר ציפורניים חשמלי לתינוק לתינוק">
+<img src="img/2026-11-09-ima-6.jpg" alt="מטפר ציפורניים חשמלי לתינוק" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לתינוק</span><span>פורסם 09.11</span></div>
+<h2 class="name">מטפר ציפורניים חשמלי לתינוק</h2><p class="ali">הדיל שלנו: 13 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-6,000 נמכרו, ראשי שיוף לפי גיל</p><p>⚠️ עובד על סוללות. משייף ולא חותך, אז לוקח קצת יותר זמן אבל בלי סיכון לחתוך את העור.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3PhStKr" target="_blank" rel="sponsored nofollow noopener" data-deal="מטפר ציפורניים חשמלי לתינוק">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לגן ולבית ספר" data-il="" data-q="קופסת אוכל בנטו לילדים לגן ולבית ספר">
+<img src="img/2026-11-09-ima-7.jpg" alt="קופסת אוכל בנטו לילדים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">לגן ולבית ספר</span><span>פורסם 09.11</span></div>
+<h2 class="name">קופסת אוכל בנטו לילדים</h2><p class="il">קופסאות אוכל מחולקות לילדים בארץ: מ-50 ₪</p><p class="ali">הדיל שלנו: 24 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, תאים נפרדים וגומיית איטום, מתאימה למיקרוגל לפי היצרן</p><p>⚠️ יש כמה עיצובים וגדלים, המחיר לאפשרות הזולה. לבדוק את הנפח בתמונות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4VJg8qj" target="_blank" rel="sponsored nofollow noopener" data-deal="קופסת אוכל בנטו לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="צעצועים" data-il="" data-q="אריחי מגנט לבנייה, סט נסיעות בקופסת פח צעצועים">
+<img src="img/2026-11-09-ima-8.jpg" alt="אריחי מגנט לבנייה, סט נסיעות בקופסת פח" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">צעצועים</span><span>פורסם 09.11</span></div>
+<h2 class="name">אריחי מגנט לבנייה, סט נסיעות בקופסת פח</h2><p class="ali">הדיל שלנו: 30 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, מגיע בקופסת מתכת שנסגרת</p><p>⚠️ זה סט נסיעות קטן עם פחות חלקים מסט רגיל. לבדוק בתמונות כמה חלקים יש בכל אפשרות.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3OmGJoF" target="_blank" rel="sponsored nofollow noopener" data-deal="אריחי מגנט לבנייה, סט נסיעות בקופסת פח">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="שינה" data-il="" data-q="מכונת רעש לבן לתינוק שינה">
+<img src="img/2026-11-09-ima-9.jpg" alt="מכונת רעש לבן לתינוק" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">שינה</span><span>פורסם 09.11</span></div>
+<h2 class="name">מכונת רעש לבן לתינוק</h2><p class="il">מכשירי רעש לבן לתינוק בארץ: מ-105 ₪</p><p class="ali">הדיל שלנו: 79 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, צלילים מרגיעים וחיישן קול</p><p>⚠️ ההפרש מהמחיר בארץ קטן יחסית. נטען ב-USB-C.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3z4MY7z" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונת רעש לבן לתינוק">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לתינוק" data-il="" data-q="מצלמת תינוק wifi שמתברגת לבית מנורה לתינוק">
 <img src="img/2026-11-08-ima-1.jpg" alt="מצלמת תינוק WiFi שמתברגת לבית מנורה" loading="lazy" width="600" height="600">
 <div class="body"><div class="meta"><span class="tag">לתינוק</span><span>פורסם 08.11</span></div>
 <h2 class="name">מצלמת תינוק WiFi שמתברגת לבית מנורה</h2><p class="il">בייבי מוניטור עם מסך בארץ: מ-249 ₪</p><p class="ali">הדיל שלנו: 27 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
@@ -107,12 +437,12 @@ var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||ev.metaKey||ev.ctrlKey)re
 <div class="body"><div class="meta"><span class="tag">רעיון למתנה</span><span>פורסם 05.11</span></div>
 <h2 class="name">סט תה מעץ לילדים</h2><p class="il">סט תה מעץ בארץ: 135 ₪</p><p class="ali">הדיל שלנו: 46 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
 <details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-1,700 נמכרו</p><p>⚠️ יש 3 אפשרויות, 46 ₪ זו הזולה. חלקים קטנים, לא לילדים מתחת לגיל 3.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c4EmLqLV" target="_blank" rel="sponsored nofollow noopener" data-deal="סט תה מעץ לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לאמא" data-il="" data-q="משאבת חלב אלחוטית, בלי ידיים לאמא">
-<img src="img/2026-11-04-ima-1.jpg" alt="משאבת חלב אלחוטית, בלי ידיים" loading="lazy" width="600" height="600">
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4EmLqLV" target="_blank" rel="sponsored nofollow noopener" data-deal="סט תה מעץ לילדים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לאמא" data-il="" data-q="משאבת חלב לבישה, בלי ידיים לאמא">
+<img src="img/2026-11-04-ima-1.jpg" alt="משאבת חלב לבישה, בלי ידיים" loading="lazy" width="600" height="600">
 <div class="body"><div class="meta"><span class="tag">לאמא</span><span>פורסם 04.11</span></div>
-<h2 class="name">משאבת חלב אלחוטית, בלי ידיים</h2><p class="il">משאבות חלב אלחוטיות בארץ: מ-428 ₪</p><p class="ali">הדיל שלנו: 49 ₪<small>מחיר למצטרפים חדשים לעליאקספרס, בזמן הפרסום</small></p>
+<h2 class="name">משאבת חלב לבישה, בלי ידיים</h2><p class="il">משאבות לבישות בארץ: מ-428 ₪</p><p class="ali">הדיל שלנו: 49 ₪<small>מחיר למצטרפים חדשים לעליאקספרס, בזמן הפרסום</small></p>
 <details><summary>למה בחרנו ומה לבדוק</summary><p>✅ דירוג 4.6, יותר מ-10,000 נמכרו</p><p>⚠️ דגם בסיסי ושקט לשאיבה מזדמנת. לא תחליף למשאבה רפואית.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c3fi8bQP" target="_blank" rel="sponsored nofollow noopener" data-deal="משאבת חלב אלחוטית, בלי ידיים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לתינוק" data-il="" data-q="תיק גב להחתלה, נפח גדול לתינוק">
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3fi8bQP" target="_blank" rel="sponsored nofollow noopener" data-deal="משאבת חלב לבישה, בלי ידיים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לתינוק" data-il="" data-q="תיק גב להחתלה, נפח גדול לתינוק">
 <img src="img/2026-11-04-ima-2.jpg" alt="תיק גב להחתלה, נפח גדול" loading="lazy" width="600" height="600">
 <div class="body"><div class="meta"><span class="tag">לתינוק</span><span>פורסם 04.11</span></div>
 <h2 class="name">תיק גב להחתלה, נפח גדול</h2><p class="il">תיקי החתלה דומים בארץ: 116-349 ₪</p><p class="ali">הדיל שלנו: 105 ₪<small>מחיר למצטרפים חדשים לעליאקספרס, בזמן הפרסום</small></p>
