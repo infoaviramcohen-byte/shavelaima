@@ -1,7 +1,7 @@
 {
  "site": "https://shavelaima.com",
  "currency": "ILS",
- "count": 79,
+ "count": 81,
  "deals": [
   {
    "id": "2026-11-29-ima-29-1630",
@@ -21,6 +21,44 @@
    "img": "https://shavelaima.com/deals/img/2026-11-29-ima-29-1630.jpg",
    "pid": "1005007938087552",
    "thumb": "https://shavelaima.com/deals/img/sm/2026-11-29-ima-29-1630.webp"
+  },
+  {
+   "id": "2026-11-29-ima-29-1900",
+   "name": "כלב רובוט חכם עם שלט",
+   "tag": "מתנה לחנוכה",
+   "store": "aliexpress",
+   "date": "2026-11-29",
+   "israel": false,
+   "il_text": null,
+   "il_from": null,
+   "ali": 130.0,
+   "ali_note": "מחיר לאפשרות הזולה, בזמן הפרסום",
+   "new_user_price": false,
+   "why": "95.8% ביקורות חיוביות, יותר מ-500 נמכרו. נטען, מגיב למגע.",
+   "warn": "יש כמה צבעים ודגמים בעמוד, המחיר לאפשרות הזולה. הדירוג קצת נמוך מרוב הדילים שלנו, שווה לקרוא ביקורות.",
+   "link": "https://s.click.aliexpress.com/e/_c4U7vKTx",
+   "img": "https://shavelaima.com/deals/img/2026-11-29-ima-29-1900.jpg",
+   "pid": "1005006920529689",
+   "thumb": "https://shavelaima.com/deals/img/sm/2026-11-29-ima-29-1900.webp"
+  },
+  {
+   "id": "2026-11-29-ima-29-2130",
+   "name": "מצלמה לילדים שמדפיסה תמונות",
+   "tag": "מתנה לחנוכה",
+   "store": "aliexpress",
+   "date": "2026-11-29",
+   "israel": false,
+   "il_text": "מצלמת ילדים מדפיסה בחנות בארץ: 134 ₪",
+   "il_from": 134.0,
+   "ali": 74.0,
+   "ali_note": "מחיר לאפשרות הזולה, בזמן הפרסום",
+   "new_user_price": false,
+   "why": "95.9% ביקורות חיוביות, יותר מ-3,900 נמכרו. מסך 2.8 אינץ׳, מצלמת וידאו.",
+   "warn": "ההדפסה בשחור לבן על נייר תרמי, לא בצבע. לבדוק בעמוד כמה גלילי נייר וכרטיס זיכרון מגיעים באפשרות שבוחרים.",
+   "link": "https://s.click.aliexpress.com/e/_c2y69dXB",
+   "img": "https://shavelaima.com/deals/img/2026-11-29-ima-29-2130.jpg",
+   "pid": "1005007137433063",
+   "thumb": "https://shavelaima.com/deals/img/sm/2026-11-29-ima-29-2130.webp"
   },
   {
    "id": "2026-11-28-ima-28-1900",
@@ -728,7 +766,7 @@
   {
    "id": "2026-11-18-ima-18-5",
    "name": "אריחי בנייה מגנטיים לילדים",
-   "tag": "לקראת Black Friday",
+   "tag": "צעצועים",
    "store": "aliexpress",
    "date": "2026-11-18",
    "israel": false,
@@ -937,7 +975,7 @@
   {
    "id": "2026-11-15-ima-15-1",
    "name": "מחמם בקבוקים נייד ונטען BornBL",
-   "tag": "לקראת Black Friday",
+   "tag": "האכלה",
    "store": "aliexpress",
    "date": "2026-11-15",
    "israel": false,
@@ -1032,7 +1070,7 @@
   {
    "id": "2026-11-11-ima-1",
    "name": "מיקרוסקופ לילדים עם מסך 2 אינץ׳",
-   "tag": "11.11 · מתנה לחנוכה",
+   "tag": "מתנה לחנוכה",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1051,7 +1089,7 @@
   {
    "id": "2026-11-11-ima-2",
    "name": "שק שינה פרוותי לתינוק עם כובע",
-   "tag": "11.11 · חורף",
+   "tag": "חורף",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1070,7 +1108,7 @@
   {
    "id": "2026-11-11-ima-3",
    "name": "מצלמת ילדים שמדפיסה תמונות",
-   "tag": "11.11 · מתנה לחנוכה",
+   "tag": "מתנה לחנוכה",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1089,7 +1127,7 @@
   {
    "id": "2026-11-11-ima-4",
    "name": "כלב רובוט על שלט, הולך, רוקד ומתוכנת",
-   "tag": "11.11 · מתנה לחנוכה",
+   "tag": "מתנה לחנוכה",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1108,7 +1146,7 @@
   {
    "id": "2026-11-11-ima-5",
    "name": "ערכת ניסויים בחשמל ומגנטיות לילדים",
-   "tag": "⏰ *שעות אחרונות של יום 11.11*",
+   "tag": "לילדים סקרנים",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
